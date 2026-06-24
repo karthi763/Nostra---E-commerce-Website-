@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Collections — Nostra</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,400&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- Announcement Bar -->
+  <div class="announcement-bar">
+    Sign Up &amp; Get <span>20% OFF</span> on Your First Order &nbsp;|&nbsp; Free Shipping Over ₹999
+  </div>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="nav-logo">No<span>s</span>tra</a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="index.html#new-arrival">New Arrivals</a></li>
+        <li><a href="index.html#most-wanted">Most Wanted</a></li>
+        <li><a href="collections.html" class="active">Collections</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="nav-icon-btn" title="Search"><i class="fa-solid fa-magnifying-glass"></i></button>
+        <button class="nav-icon-btn" title="Wishlist"><i class="fa-regular fa-heart"></i></button>
+        <button class="nav-icon-btn" title="Cart"><i class="fa-solid fa-bag-shopping"></i></button>
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="index.html">Home</a>
+      <a href="index.html#new-arrival">New Arrivals</a>
+      <a href="index.html#most-wanted">Most Wanted</a>
+      <a href="collections.html" class="active">Collections</a>
+      <a href="contact.html">Contact Us</a>
+    </div>
+  </nav>
+
+  <!-- Page Header -->
+  <div class="page-header">
+    <div class="container">
+      <div class="breadcrumb">
+        <a href="index.html">Home</a>
+        <i class="fa-solid fa-chevron-right" style="font-size:0.65rem"></i>
+        <span>Collections</span>
+      </div>
+      <h1>Our Collections</h1>
+      <p>Explore our full range — from streetwear to formal, footwear to accessories</p>
+    </div>
+  </div>
+
+  <!-- Toolbar: Search + Filter -->
+  <div class="collections-toolbar">
+    <div class="container">
+      <div class="toolbar-inner">
+        <div class="search-wrap">
+          <i class="fa-solid fa-magnifying-glass"></i>
+          <input type="text" id="searchInput" placeholder="Search products…" autocomplete="off" />
+        </div>
+        <div class="filter-group" id="filterGroup">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="men">Men</button>
+          <button class="filter-btn" data-filter="women">Women</button>
+          <button class="filter-btn" data-filter="footwear">Footwear</button>
+          <button class="filter-btn" data-filter="accessories">Accessories</button>
+          <button class="filter-btn" data-filter="sale">Sale</button>
+        </div>
+        <select class="sort-select" id="sortSelect">
+          <option value="default">Sort: Featured</option>
+          <option value="price-asc">Price: Low to High</option>
+          <option value="price-desc">Price: High to Low</option>
+          <option value="name-asc">Name: A–Z</option>
+        </select>
+      </div>
+      <div class="results-count" id="resultsCount"></div>
+    </div>
+  </div>
+
+  <!-- Products Grid -->
+  <div class="container">
+    <div class="collections-layout" id="collectionsGrid">
+      <!-- Populated by script.js -->
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-logo">No<span>s</span>tra</div>
+          <p class="footer-about">Nostra is your go-to destination for contemporary fashion. We bring style, quality, and affordability together in one seamless experience.</p>
+          <div class="footer-socials">
+            <a href="#" class="social-btn"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" class="social-btn"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" class="social-btn"><i class="fa-brands fa-twitter"></i></a>
+            <a href="#" class="social-btn"><i class="fa-brands fa-youtube"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h5>Quick Links</h5>
+          <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="collections.html">Collections</a>
+            <a href="contact.html">Contact Us</a>
+            <a href="#">About Us</a>
+            <a href="#">Size Guide</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h5>Support</h5>
+          <div class="footer-links">
+            <a href="#">FAQs</a>
+            <a href="#">Track Order</a>
+            <a href="#">Return Policy</a>
+            <a href="#">Shipping Info</a>
+            <a href="#">Privacy Policy</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h5>Contact</h5>
+          <div class="footer-contact-item">
+            <i class="fa-solid fa-location-dot"></i>
+            <span>42, Fashion Street, Mumbai, MH 400001</span>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fa-solid fa-phone"></i>
+            <span>+91 98765 43210</span>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fa-solid fa-envelope"></i>
+            <span>hello@nostra.com</span>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2025 <a href="index.html">Nostra</a>. All rights reserved.</span>
+        <span>Made with <i class="fa-solid fa-heart" style="color:#e05252"></i> for fashion lovers</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast"></div>
+  <script src="script.js"></script>
+</body>
+</html>

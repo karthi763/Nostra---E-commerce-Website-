@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us — Nostra</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,400&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- Announcement Bar -->
+  <div class="announcement-bar">
+    Sign Up &amp; Get <span>20% OFF</span> on Your First Order &nbsp;|&nbsp; Free Shipping Over ₹999
+  </div>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="nav-logo">No<span>s</span>tra</a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="index.html#new-arrival">New Arrivals</a></li>
+        <li><a href="index.html#most-wanted">Most Wanted</a></li>
+        <li><a href="collections.html">Collections</a></li>
+        <li><a href="contact.html" class="active">Contact Us</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="nav-icon-btn" title="Search"><i class="fa-solid fa-magnifying-glass"></i></button>
+        <button class="nav-icon-btn" title="Wishlist"><i class="fa-regular fa-heart"></i></button>
+        <button class="nav-icon-btn" title="Cart"><i class="fa-solid fa-bag-shopping"></i></button>
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="index.html">Home</a>
+      <a href="index.html#new-arrival">New Arrivals</a>
+      <a href="index.html#most-wanted">Most Wanted</a>
+      <a href="collections.html">Collections</a>
+      <a href="contact.html" class="active">Contact Us</a>
+    </div>
+  </nav>
+
+  <!-- Page Header -->
+  <div class="page-header">
+    <div class="container">
+      <div class="breadcrumb">
+        <a href="index.html">Home</a>
+        <i class="fa-solid fa-chevron-right" style="font-size:0.65rem"></i>
+        <span>Contact Us</span>
+      </div>
+      <h1>Get In Touch</h1>
+      <p>We'd love to hear from you — questions, feedback, or just a hello!</p>
+    </div>
+  </div>
+
+  <!-- Contact Section -->
+  <section class="contact-section section-pad">
+    <div class="container">
+      <div class="contact-grid">
+
+        <!-- Contact Info -->
+        <div class="contact-info">
+          <h2>We're Here to <span class="text-accent">Help</span></h2>
+          <p>Have a question about your order, sizing, or just want to know more about Nostra? Reach out and our team will get back to you within 24 hours.</p>
+
+          <div class="contact-detail">
+            <div class="contact-icon"><i class="fa-solid fa-location-dot"></i></div>
+            <div>
+              <h5>Our Store</h5>
+              <p>42, Fashion Street, Colaba<br>Mumbai, Maharashtra 400001</p>
+            </div>
+          </div>
+
+          <div class="contact-detail">
+            <div class="contact-icon"><i class="fa-solid fa-phone"></i></div>
+            <div>
+              <h5>Phone</h5>
+              <p>+91 98765 43210<br>Mon–Sat, 10am – 7pm</p>
+            </div>
+          </div>
+
+          <div class="contact-detail">
+            <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
+            <div>
+              <h5>Email</h5>
+              <p>hello@nostra.com<br>support@nostra.com</p>
+            </div>
+          </div>
+
+          <div class="contact-detail">
+            <div class="contact-icon"><i class="fa-solid fa-clock"></i></div>
+            <div>
+              <h5>Business Hours</h5>
+              <p>Monday – Saturday: 10am – 7pm<br>Sunday: 11am – 5pm</p>
+            </div>
+          </div>
+
+          <!-- Social Links -->
+          <div style="margin-top:1.5rem;">
+            <h5 style="font-size:0.75rem;text-transform:uppercase;letter-spacing:0.1em;color:var(--mid);margin-bottom:1rem;font-weight:700;">Follow Us</h5>
+            <div class="footer-socials">
+              <a href="#" class="social-btn" style="border-color:var(--light);color:var(--black)"><i class="fa-brands fa-instagram"></i></a>
+              <a href="#" class="social-btn" style="border-color:var(--light);color:var(--black)"><i class="fa-brands fa-facebook-f"></i></a>
+              <a href="#" class="social-btn" style="border-color:var(--light);color:var(--black)"><i class="fa-brands fa-twitter"></i></a>
+              <a href="#" class="social-btn" style="border-color:var(--light);color:var(--black)"><i class="fa-brands fa-youtube"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Contact Form -->
+        <div class="contact-form-wrap">
+          <h3>Send Us a <span class="text-accent">Message</span></h3>
+
+          <form id="contactForm" onsubmit="handleContactForm(event)">
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="firstName">First Name</label>
+                <input type="text" id="firstName" placeholder="Rahul" required />
+              </div>
+              <div class="form-group">
+                <label for="lastName">Last Name</label>
+                <input type="text" id="lastName" placeholder="Sharma" required />
+              </div>
+              <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" placeholder="rahul@email.com" required />
+              </div>
+              <div class="form-group">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" placeholder="+91 98765 43210" />
+              </div>
+              <div class="form-group full">
+                <label for="subject">Subject</label>
+                <select id="subject" required>
+                  <option value="" disabled selected>Select a topic…</option>
+                  <option value="order">Order Query</option>
+                  <option value="return">Return / Exchange</option>
+                  <option value="shipping">Shipping & Delivery</option>
+                  <option value="product">Product Information</option>
+                  <option value="other">Other</option>
+                </select>
+              </div>
+              <div class="form-group full">
+                <label for="message">Message</label>
+                <textarea id="message" placeholder="Tell us how we can help you…" required></textarea>
+              </div>
+            </div>
+            <div class="form-submit">
+              <button type="submit" class="btn btn-dark">Send Message &nbsp;<i class="fa-solid fa-paper-plane"></i></button>
+            </div>
+          </form>
+
+          <!-- Success State -->
+          <div class="form-success" id="formSuccess">
+            <i class="fa-solid fa-circle-check"></i>
+            <h4>Message Sent!</h4>
+            <p>Thanks for reaching out. We'll get back to you within 24 hours.</p>
+            <button onclick="resetForm()" class="btn btn-outline" style="margin-top:1.2rem;">Send Another</button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Map Section (decorative) -->
+  <div style="background:var(--off-white);height:280px;display:flex;align-items:center;justify-content:center;border-top:1px solid var(--light);">
+    <div style="text-align:center;color:var(--mid);">
+      <i class="fa-solid fa-map-location-dot" style="font-size:3rem;margin-bottom:1rem;color:var(--accent)"></i>
+      <p style="font-size:0.9rem;">42, Fashion Street, Colaba, Mumbai — 400001</p>
+      <a href="https://maps.google.com" target="_blank" rel="noopener" class="btn btn-dark" style="margin-top:1rem;display:inline-block;">Open in Google Maps</a>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-logo">No<span>s</span>tra</div>
+          <p class="footer-about">Nostra is your go-to destination for contemporary fashion. We bring style, quality, and affordability together in one seamless experience.</p>
+          <div class="footer-socials">
+            <a href="#" class="social-btn"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" class="social-btn"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" class="social-btn"><i class="fa-brands fa-twitter"></i></a>
+            <a href="#" class="social-btn"><i class="fa-brands fa-youtube"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h5>Quick Links</h5>
+          <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="collections.html">Collections</a>
+            <a href="contact.html">Contact Us</a>
+            <a href="#">About Us</a>
+            <a href="#">Size Guide</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h5>Support</h5>
+          <div class="footer-links">
+            <a href="#">FAQs</a>
+            <a href="#">Track Order</a>
+            <a href="#">Return Policy</a>
+            <a href="#">Shipping Info</a>
+            <a href="#">Privacy Policy</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h5>Contact</h5>
+          <div class="footer-contact-item">
+            <i class="fa-solid fa-location-dot"></i>
+            <span>42, Fashion Street, Mumbai, MH 400001</span>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fa-solid fa-phone"></i>
+            <span>+91 98765 43210</span>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fa-solid fa-envelope"></i>
+            <span>hello@nostra.com</span>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2025 <a href="index.html">Nostra</a>. All rights reserved.</span>
+        <span>Made with <i class="fa-solid fa-heart" style="color:#e05252"></i> for fashion lovers</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast"></div>
+  <script src="script.js"></script>
+</body>
+</html>
